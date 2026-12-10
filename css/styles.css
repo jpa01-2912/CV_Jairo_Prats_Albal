@@ -1,12 +1,7 @@
-@charset "UTF-8";
 /* Base y contenedor */
 body {
   color: #1e1e1e;
   font-family: "Nunito", Arial, sans-serif;
-}
-
-main {
-  padding-bottom: 90px;
 }
 
 /* Cabecera */
