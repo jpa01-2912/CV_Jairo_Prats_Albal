@@ -5,14 +5,6 @@ body {
 }
 
 /* Cabecera */
-.cabecera {
-  background-color: white;
-}
-.cabecera h1 {
-  margin: 0;
-  font-size: 20px;
-}
-
 .foto {
   width: 70px;
   height: 70px;
@@ -54,10 +46,6 @@ body {
 .contenido h2 {
   margin: 0;
   font-size: 16px;
-}
-.contenido p {
-  margin-left: 6px;
-  color: #0c8599;
 }
 
 /* Más información */
