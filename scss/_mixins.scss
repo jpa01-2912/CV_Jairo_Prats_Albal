@@ -1,0 +1,4 @@
+// Esquinas redondeadas
+@mixin redondear($medida) {
+  border-radius: $medida;
+}

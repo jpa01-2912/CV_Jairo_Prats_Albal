@@ -1,0 +1,31 @@
+/* Iconos de contacto */
+.pie {
+  background-color: $blanco;
+}
+
+.icono {
+  display: inline-block;
+  width: 36px;
+  height: 36px;
+  margin: 0 $separacion;
+  color: $blanco;
+  line-height: 36px;
+  @include redondear(50%);
+}
+
+.linkedin {
+  background-color: #0a66c2;
+}
+
+.facebook {
+  background-color: #3b5998;
+}
+
+.github {
+  color: black;
+  font-size: 36px;
+}
+
+.correo {
+  background: linear-gradient(45deg, #f59f00, #e64980, #7048e8);
+}

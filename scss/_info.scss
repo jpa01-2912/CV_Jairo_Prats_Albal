@@ -1,0 +1,17 @@
+/* Más información */
+.informacion {
+  padding: $separacion 0 60px;
+
+  .list-group-item {
+    border-color: $color-texto;
+  }
+}
+
+.telefono {
+  color: $azul;
+  text-decoration: none;
+}
+
+.inmediato {
+  color: $rojo;
+}

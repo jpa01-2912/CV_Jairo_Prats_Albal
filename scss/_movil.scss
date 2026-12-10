@@ -1,0 +1,30 @@
+/* Estilos para móviles */
+@media (max-width: 575px) {
+  body {
+    font-size: 17px;
+  }
+
+  main {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .cabecera h1 {
+    font-size: 22px;
+  }
+
+  .titulo {
+    padding: 14px;
+  }
+
+  .icono {
+    width: 44px;
+    height: 44px;
+    line-height: 44px;
+    font-size: 20px;
+  }
+
+  .github {
+    font-size: 44px;
+  }
+}

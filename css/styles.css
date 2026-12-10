@@ -1,0 +1,141 @@
+@charset "UTF-8";
+/* Base y contenedor */
+body {
+  color: #1e1e1e;
+  font-family: "Nunito", Arial, sans-serif;
+}
+
+main {
+  padding-bottom: 90px;
+}
+
+/* Cabecera */
+.cabecera {
+  background-color: white;
+}
+.cabecera h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.foto {
+  width: 70px;
+  height: 70px;
+  border: 1px solid #1e1e1e;
+}
+
+.enlace {
+  color: #0c8599;
+  text-decoration: none;
+}
+
+/* Desplegables */
+.caja {
+  border: 1px solid #1e1e1e;
+  border-radius: 16px;
+}
+
+.titulo {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: none;
+  color: #1e1e1e;
+  text-align: left;
+}
+.titulo i {
+  line-height: 24px;
+}
+.titulo .cerrado, .titulo.collapsed .abierto {
+  display: none;
+}
+.titulo .abierto, .titulo.collapsed .cerrado {
+  display: inline;
+}
+
+.contenido {
+  padding: 0 12px 12px;
+}
+.contenido h2 {
+  margin: 0;
+  font-size: 16px;
+}
+.contenido p {
+  margin-left: 6px;
+  color: #0c8599;
+}
+
+/* Más información */
+.informacion {
+  padding: 12px 0 60px;
+}
+.informacion .list-group-item {
+  border-color: #1e1e1e;
+}
+
+.telefono {
+  color: #1971c2;
+  text-decoration: none;
+}
+
+.inmediato {
+  color: #e03131;
+}
+
+/* Iconos de contacto */
+.pie {
+  background-color: white;
+}
+
+.icono {
+  display: inline-block;
+  width: 36px;
+  height: 36px;
+  margin: 0 12px;
+  color: white;
+  line-height: 36px;
+  border-radius: 50%;
+}
+
+.linkedin {
+  background-color: #0a66c2;
+}
+
+.facebook {
+  background-color: #3b5998;
+}
+
+.github {
+  color: black;
+  font-size: 36px;
+}
+
+.correo {
+  background: linear-gradient(45deg, #f59f00, #e64980, #7048e8);
+}
+
+/* Estilos para móviles */
+@media (max-width: 575px) {
+  body {
+    font-size: 17px;
+  }
+  main {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .cabecera h1 {
+    font-size: 22px;
+  }
+  .titulo {
+    padding: 14px;
+  }
+  .icono {
+    width: 44px;
+    height: 44px;
+    line-height: 44px;
+    font-size: 20px;
+  }
+  .github {
+    font-size: 44px;
+  }
+}
